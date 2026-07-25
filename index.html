@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviAura AI - AI-Powered Recovery & Prevention Platform | Google Prompt Wars</title>
+  <meta name="description" content="A world-class multi-modal GenAI recovery and relapse prevention platform for substance use disorders and caregivers." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Ambient Aurora Waves Background -->
+  <div class="aurora-bg-container" aria-hidden="true">
+    <div class="aurora-blob aurora-blob-1"></div>
+    <div class="aurora-blob aurora-blob-2"></div>
+    <div class="aurora-blob aurora-blob-3"></div>
+  </div>
+
+  <div id="app">
+    <!-- Header Bar -->
+    <header class="app-header" role="banner">
+      <div class="brand-title">
+        <div class="brand-icon">⚡</div>
+        <span>ReviAura AI</span>
+        <span style="font-size: 0.75rem; background: rgba(61, 217, 255, 0.15); color: var(--aurora-cyan); padding: 0.25rem 0.6rem; border-radius: var(--radius-full); border: 1px solid var(--border-aurora-cyan); font-weight: 700;">
+          Google Prompt Wars Keynote
+        </span>
+      </div>
+
+      <div class="header-actions">
+        <!-- Dual Persona Switcher -->
+        <div class="persona-toggle-container" role="radiogroup" aria-label="Target Persona Switcher">
+          <button id="persona-btn-individual" class="persona-btn active" role="radio" aria-checked="true">
+            🌱 Recovering Individual
+          </button>
+          <button id="persona-btn-caregiver" class="persona-btn" role="radio" aria-checked="false">
+            🤝 Caregiver / Family
+          </button>
+        </div>
+
+        <!-- High Contrast Accessibility Toggle -->
+        <button id="btn-toggle-contrast" class="btn btn-secondary" style="padding: 0.5rem 0.9rem; font-size: 0.88rem;" title="Toggle High Contrast Accessibility">
+          👁️ Accessibility
+        </button>
+
+        <!-- Emergency SOS Button -->
+        <button id="btn-global-sos" class="btn-sos" aria-label="Trigger Immediate Emergency SOS">
+          🚨 SOS EMERGENCY
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="app-container">
+      <!-- Sidebar Navigation -->
+      <nav class="app-sidebar" role="navigation" aria-label="Main Module Navigation">
+        <button class="nav-item active" data-tab="companion">
+          <span class="nav-icon">✨</span> AI Companion
+        </button>
+        <button class="nav-item" data-tab="craving">
+          <span class="nav-icon">🌊</span> Craving & Relapse Kit
+        </button>
+        <button class="nav-item" data-tab="emergency">
+          <span class="nav-icon">🚨</span> Emergency SOS
+        </button>
+        <button class="nav-item" data-tab="caregiver">
+          <span class="nav-icon">🤝</span> Caregiver Portal
+        </button>
+        <button class="nav-item" data-tab="edu">
+          <span class="nav-icon">🧠</span> Educational Hub
+        </button>
+        <button class="nav-item" data-tab="prompt-engine">
+          <span class="nav-icon">⚡</span> AI Prompt Engine
+        </button>
+        <button class="nav-item" data-tab="journey">
+          <span class="nav-icon">⏱️</span> Recovery Journey
+        </button>
+        <button class="nav-item" data-tab="family">
+          <span class="nav-icon">🏡</span> Family Support
+        </button>
+      </nav>
+
+      <!-- Main Content View Container -->
+      <main class="app-main" id="main-content" role="main">
+        <section id="tab-companion" class="tab-panel active"></section>
+        <section id="tab-craving" class="tab-panel"></section>
+        <section id="tab-emergency" class="tab-panel"></section>
+        <section id="tab-caregiver" class="tab-panel"></section>
+        <section id="tab-edu" class="tab-panel"></section>
+        <section id="tab-prompt-engine" class="tab-panel"></section>
+        <section id="tab-journey" class="tab-panel"></section>
+        <section id="tab-family" class="tab-panel"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Emergency SOS Modal Overlay -->
+  <div id="sos-modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="sos-modal-title">
+    <div class="modal-card modal-emergency">
+      <button id="sos-modal-close" class="modal-close" aria-label="Close Emergency Modal">&times;</button>
+      <h2 id="sos-modal-title" style="color: #FFC0D3; font-size: 1.8rem; margin-bottom: 0.5rem;">🚨 CRISIS SAFETY OVERRIDE</h2>
+      <p style="color: #fee2e2;">Zero-typing crisis support activated. What immediate assistance do you need?</p>
+
+      <div style="display: flex; flex-direction: column; gap: 0.85rem; margin: 1.75rem 0;">
+        <a href="tel:988" class="btn btn-danger" style="font-size: 1.1rem;">📞 Call 988 Crisis Lifeline Immediately</a>
+        <button id="modal-btn-read-script" class="btn btn-primary" style="font-size: 1rem;">🎙️ Play Emergency Speech Script Out Loud</button>
+        <button id="modal-btn-notify-caregiver" class="btn btn-secondary" style="font-size: 1rem;">📱 Send Emergency Alert to Caregiver</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Bundle -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
