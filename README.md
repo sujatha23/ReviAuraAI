@@ -1,4 +1,4 @@
-# ReviAura AI — Google Prompt Wars H2S
+# ReviAura AI sample — Google Prompt Wars H2S
 
 A world-class, multi-modal, GenAI-powered recovery and relapse prevention platform for individuals navigating substance use disorders and their caregivers.
 
